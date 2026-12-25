@@ -2,6 +2,36 @@ import { Project } from '../types';
 
 export const projectsData: Project[] = [
   {
+    id: "emergency-room-data-platform",
+    title: "Emergency Room Data Management & Decision Support System",
+    subtitle: "Team project · Data Orchestration Engineer",
+    category: "Data Engineering",
+    secondaryCategories: ["Analytics"],
+    status: "Completed",
+    description: "Completed team project using Airflow, Spark and Kafka to orchestrate 15,000 synthetic emergency-room visits through a bronze → silver → gold medallion pipeline. DAG er_medallion_pipeline moves data from PostgreSQL through Parquet into a data warehouse on a daily 02:00 schedule.",
+    technologies: ["Apache Airflow", "Apache Spark", "Apache Kafka", "PostgreSQL", "Parquet", "Medallion Architecture"],
+    featured: true,
+    github: "https://github.com/ahmedbadawix77x-gif/Emergency-Room-Data-Management-Decision-Support-System/tree/main/Spark_Kafka_Airflow_Env",
+    imageAccent: "linear-gradient(135deg, #0F2A5F 0%, #2563EB 50%, #06B6D4 100%)",
+    details: {
+      problem: "Prepare 15,000 synthetic emergency-room visits for a data warehouse and decision support.",
+      idea: "Use bronze, silver and gold stages with Airflow orchestration.",
+      solution: "DAG er_medallion_pipeline runs bronze_extract → silver_transform → gold_load. Spark and Kafka are part of the stack; data moves from PostgreSQL through Parquet into the warehouse on a daily 02:00 schedule.",
+      role: "Data Orchestration Engineer on the team project.",
+      challenges: "Coordinate the extract, transform and load stages across Airflow, Spark and Kafka.",
+      howISolvedThem: "Use separate DAG tasks for extraction, transformation and loading on a daily schedule.",
+      whatILearned: "Airflow orchestration of a multi-stage medallion workflow.",
+      futureImprovements: "Extend data-quality checks and monitoring around the scheduled workflow.",
+      highlights: [
+        "Airflow DAG er_medallion_pipeline",
+        "bronze_extract → silver_transform → gold_load",
+        "15,000 synthetic ER visits",
+        "PostgreSQL → Parquet → data warehouse at 02:00 daily"
+      ]
+    }
+  },
+
+  {
     id: "efidp-platform",
     title: "EFIDP — Egypt Financial Intelligence Data Platform",
     subtitle: "Enterprise Data Lakehouse & Financial Analytics Platform",
