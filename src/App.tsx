@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { Suspense, lazy, useState, useEffect } from 'react';
 import { HashRouter, Routes, Route, useLocation } from 'react-router-dom';
 import { Navbar } from './components/Navbar';
 import { Footer } from './components/Footer';
@@ -6,13 +6,15 @@ import { ResumeModal } from './components/ResumeModal';
 import { CustomCursor } from './components/CustomCursor';
 
 import { HomePage } from './pages/HomePage';
-import { AboutPage } from './pages/AboutPage';
-import { ProjectsPage } from './pages/ProjectsPage';
-import { SkillsPage } from './pages/SkillsPage';
-import { JourneyPage } from './pages/JourneyPage';
-import { CertificatesPage } from './pages/CertificatesPage';
-import { LeadershipPage } from './pages/LeadershipPage';
-import { ContactPage } from './pages/ContactPage';
+
+// Secondary pages load on demand, so the first paint only ships the home page.
+const AboutPage = lazy(() => import('./pages/AboutPage').then((m) => ({ default: m.AboutPage })));
+const ProjectsPage = lazy(() => import('./pages/ProjectsPage').then((m) => ({ default: m.ProjectsPage })));
+const SkillsPage = lazy(() => import('./pages/SkillsPage').then((m) => ({ default: m.SkillsPage })));
+const JourneyPage = lazy(() => import('./pages/JourneyPage').then((m) => ({ default: m.JourneyPage })));
+const CertificatesPage = lazy(() => import('./pages/CertificatesPage').then((m) => ({ default: m.CertificatesPage })));
+const LeadershipPage = lazy(() => import('./pages/LeadershipPage').then((m) => ({ default: m.LeadershipPage })));
+const ContactPage = lazy(() => import('./pages/ContactPage').then((m) => ({ default: m.ContactPage })));
 
 // Scroll to top on route change
 function ScrollToTop() {
@@ -32,6 +34,7 @@ function AppContent() {
       <ScrollToTop />
 
       <main className="flex-1">
+        <Suspense fallback={<div className="min-h-[60vh]" />}>
         <Routes>
           <Route path="/" element={<HomePage onOpenResume={() => setIsResumeModalOpen(true)} />} />
           <Route path="/about" element={<AboutPage />} />
@@ -44,6 +47,7 @@ function AppContent() {
           {/* Fallback — go home */}
           <Route path="*" element={<HomePage onOpenResume={() => setIsResumeModalOpen(true)} />} />
         </Routes>
+        </Suspense>
       </main>
 
       <Footer />

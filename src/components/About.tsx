@@ -49,8 +49,10 @@ export const About: React.FC = () => {
               <div className="flex items-center gap-3 pb-3 border-b border-[#EEF7FF]">
                 <div className="w-12 h-12 rounded-full overflow-hidden shrink-0 border-2 border-[#3B82F6]/30 shadow-xs">
                   <img
-                    src="/ahmed-photo.jpg"
+                    src="/ahmed-photo.webp"
                     alt="Ahmed Badawy"
+                    loading="lazy"
+                    decoding="async"
                     className="w-full h-full object-cover"
                     style={{ transform: 'scale(1.42)', transformOrigin: '50% 22%' }}
                   />

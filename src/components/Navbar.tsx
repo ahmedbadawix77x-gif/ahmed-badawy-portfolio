@@ -65,8 +65,11 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenResume }) => {
             />
             <div className="absolute inset-[2px] rounded-full bg-white overflow-hidden">
               <img
-                src="/ahmed-photo.jpg"
+                src="/ahmed-photo.webp"
                 alt="Ahmed Badawy"
+                width="512"
+                height="512"
+                decoding="async"
                 className="w-full h-full object-cover"
                 style={{
                   transform: 'scale(1.42)',
