@@ -10,7 +10,7 @@ export const certificatesData: Certificate[] = [
     skillsAcquired: ["Backend Architecture", "Python", "Django", "API Design", "Database Integration"],
     category: "Technical",
     status: "Completed",
-    image: "/certificates/cert-gdg-backend.png",
+    image: "/certificates/cert-gdg-backend.webp",
     date: "Jul 2026",
     issuer: "Google Developer Group"
   },
@@ -23,7 +23,7 @@ export const certificatesData: Certificate[] = [
     skillsAcquired: ["React.js", "Component Architecture", "JavaScript ES6+", "Responsive UI", "Frontend Development"],
     category: "Technical",
     status: "Completed",
-    image: "/certificates/cert-ieee-react.png",
+    image: "/certificates/cert-ieee-react.webp",
     date: "Sep 2025",
     issuer: "IEEE / TechVerse 3.0"
   },
@@ -36,7 +36,7 @@ export const certificatesData: Certificate[] = [
     skillsAcquired: ["AI for Business", "Prompt Engineering", "AI Tools Integration", "Ethical AI Use"],
     category: "AI & Data",
     status: "Completed",
-    image: "/certificates/cert-hp-ai-business.png",
+    image: "/certificates/cert-hp-ai-business.webp",
     date: "Nov 2025",
     issuer: "HP LIFE / HP Foundation"
   },
@@ -49,7 +49,7 @@ export const certificatesData: Certificate[] = [
     skillsAcquired: ["AI Fundamentals", "Machine Learning Concepts", "AI Data Importance", "Business AI", "Ethical AI Awareness"],
     category: "AI & Data",
     status: "Completed",
-    image: "/certificates/cert-hp-ai-beginners.png",
+    image: "/certificates/cert-hp-ai-beginners.webp",
     date: "Nov 2025",
     issuer: "HP LIFE / HP Foundation"
   },
@@ -62,7 +62,7 @@ export const certificatesData: Certificate[] = [
     skillsAcquired: ["Professional Networking", "Personal Branding", "Career Development", "Digital Tools", "Communication Strategy"],
     category: "Professional & Leadership",
     status: "Completed",
-    image: "/certificates/cert-hp-communication.png",
+    image: "/certificates/cert-hp-communication.webp",
     date: "Nov 2025",
     issuer: "HP LIFE / HP Foundation"
   }
