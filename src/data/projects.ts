@@ -73,8 +73,7 @@ export const projectsData: Project[] = [
     description: "Comprehensive GPU specifications dataset engineering and analysis using Python and Pandas. Covers end-to-end data cleaning, exploratory data analysis (EDA), statistical summaries, manufacturer and foundry comparative analysis, dimensional aggregation, and Matplotlib visualizations. Part of the DEPI Microsoft Data Engineering track.",
     technologies: ["Python", "Pandas", "NumPy", "Matplotlib", "Data Cleaning", "EDA", "Statistical Analysis", "Feature Engineering"],
     featured: true,
-    github: "https://github.com/ahmedbadawix77x-gif/Data-engineering-projects",
-    demo: "https://github.com/ahmedbadawix77x-gif/Data-engineering-projects",
+    github: "https://github.com/ahmedbadawix77x-gif/DataLab-GPU-and-IMDB-Analytics",
     imageAccent: "linear-gradient(135deg, #1D4ED8 0%, #60A5FA 100%)",
     details: {
       problem: "Understanding GPU market trends, performance characteristics, manufacturer patterns, and silicon foundry relationships requires structured data engineering and rigorous analytical pipelines.",
