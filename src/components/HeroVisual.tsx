@@ -309,8 +309,11 @@ export const HeroVisual: React.FC = () => {
             }}
           >
             <img
-              src="/ahmed-photo.jpg"
+              src="/ahmed-photo.webp"
               alt="Ahmed Badawy"
+              decoding="async"
+              width="512"
+              height="512"
               className="w-full h-full object-cover"
               style={{
                 transform: 'scale(1.42)',
