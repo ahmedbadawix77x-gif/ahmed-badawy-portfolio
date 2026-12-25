@@ -104,8 +104,8 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenResume }) => {
         <div className="hidden md:flex items-center gap-2.5">
           <a
             id="nav-resume-btn"
-            href="/Ahmed_Badawy_CV_20261225.pdf"
-            download="Ahmed_Badawy_CV_20261225.pdf"
+            href="/Ahmed_Badawy_CV_20261225_v2.pdf"
+            download="Ahmed_Badawy_CV_20261225_v2.pdf"
             className="px-4 py-1.5 rounded-full bg-gradient-to-r from-[#3B82F6] to-[#2563EB] hover:from-[#2563EB] hover:to-[#1D4ED8] text-white text-xs font-bold shadow-md shadow-blue-500/20 active:scale-95 transition-all duration-150 flex items-center gap-1.5"
           >
             <FileText className="w-3.5 h-3.5" />
@@ -124,8 +124,8 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenResume }) => {
         <div className="flex md:hidden items-center gap-2">
           <a
             id="nav-mobile-resume"
-            href="/Ahmed_Badawy_CV_20261225.pdf"
-            download="Ahmed_Badawy_CV_20261225.pdf"
+            href="/Ahmed_Badawy_CV_20261225_v2.pdf"
+            download="Ahmed_Badawy_CV_20261225_v2.pdf"
             className="px-3 py-1 rounded-full bg-gradient-to-r from-[#3B82F6] to-[#2563EB] text-white text-[11px] font-bold shadow-xs flex items-center gap-1"
             aria-label="Download CV"
           >
@@ -169,8 +169,8 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenResume }) => {
 
           <div className="pt-2 flex gap-2">
             <a
-              href="/Ahmed_Badawy_CV_20261225.pdf"
-              download="Ahmed_Badawy_CV_20261225.pdf"
+              href="/Ahmed_Badawy_CV_20261225_v2.pdf"
+              download="Ahmed_Badawy_CV_20261225_v2.pdf"
               onClick={() => setMobileMenuOpen(false)}
               className="flex-1 flex items-center justify-center gap-1.5 py-2 rounded-lg text-xs font-bold text-white bg-gradient-to-r from-[#3B82F6] to-[#2563EB]"
             >
