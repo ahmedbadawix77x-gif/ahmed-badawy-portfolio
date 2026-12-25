@@ -324,8 +324,8 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume }) => {
 
                 <a
                   id="hero-resume-btn"
-                  href="/Ahmed_Badawy_CV.pdf"
-                  download="Ahmed_Badawy_CV.pdf"
+                  href="/Ahmed_Badawy_CV_20261225.pdf"
+                  download="Ahmed_Badawy_CV_20261225.pdf"
                   className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl font-bold text-xs text-[#0F2A5F] bg-[#F8FBFF] hover:bg-white border border-[#DCEEFF] shadow-xs active:scale-95 transition-all"
                 >
                   <FileText className="w-3.5 h-3.5 text-[#3B82F6]" />
